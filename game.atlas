@@ -124,12 +124,12 @@ NationIcons/Bahia
   index: -1
 UnitIcons/Zuavo Baiano
   rotate: false
-  xy: 296, 652
+  xy: 307, 666
   size: 81, 81
   orig: 66, 65
   offset: 0, 0
   index: -1
-TileSets/AbsoluteUnits/Units/Sertanejo Rebelde
+TileSets/AbsoluteUnits/Units/Zuavo Baiano
   rotate: false
   xy: 96, 579
   size: 77, 65
@@ -173,7 +173,7 @@ UnitIcons/Sertanejo Rebelde
   index: -1
 TileSets/AbsoluteUnits/Units/Sertanejo Rebelde
   rotate: false
-  xy: 96, 579
+  xy: 90, 763
   size: 77, 65
   orig: 77, 65
   offset: 0, 0
