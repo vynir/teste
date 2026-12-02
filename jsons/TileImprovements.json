@@ -17,7 +17,7 @@
 	}
 	{
     "name":"Estância"
-    "uniqueTo": "Rio Grande do Sul"
+    "uniqueTo": "Piratiní"
     "replaces": "Pasture",
     "terrainsCanBeBuiltOn": ["Land"]
     "turnsToBuild": 8,
