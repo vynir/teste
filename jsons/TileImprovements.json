@@ -17,7 +17,7 @@
 	}
 	{
     "name":"Estância"
-    "uniqueTo": "Piratiní"
+    "uniqueTo": "Piratini"
     "replaces": "Pasture",
     "terrainsCanBeBuiltOn": ["Land"]
     "turnsToBuild": 8,
