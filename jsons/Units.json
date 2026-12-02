@@ -24,7 +24,7 @@
 	{
 		"name": "Estanciero",
 		"unitType": "Civilian",
-		"uniqueTo": "Rio Grande do Sul",
+		"uniqueTo": "Piratiní",
 		"replaces": "Worker",
 		"movement": 5,
 		"cost": 40,
@@ -38,7 +38,7 @@
 	{
 		"name": "Gaucho Rebelde",
 		"unitType": "Mounted",
-		"uniqueTo": "Rio Grande do Sul",
+		"uniqueTo": "Piratiní",
 		"replaces": "Lancer",
 		"movement": 5,
 		"strength": 28,
